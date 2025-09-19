@@ -1,4 +1,4 @@
-// Todo.jsx
+
 import React, { useState } from 'react';
 
 export function Todo() {
