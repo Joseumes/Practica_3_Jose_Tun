@@ -9,7 +9,7 @@ export function Todo() {
   const filteredTodos = todos.filter((todo) => {
     if (filter === 'completed') return todo.completed;
     if (filter === 'pending') return !todo.completed;
-    return true; // 'all'
+    return true; 
   });
 
   function addTodo() {
